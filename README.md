@@ -5,51 +5,61 @@
     
 </p>
 
-<h2 align="center"> Insert Project Title Here </h2>
-<h4 align="center"> Insert Project Description Here <h4>
+<h2 align="center"> SQL Fundamentals Course </h2>
+<h4 align="center"> Introduction to Structured Query Language for data retrieval and manipulation from relational databases <h4>
 
 ## Demo - [Link](link)
 
-## :fire: Features
+## :fire: Learning Objectives
 
-- point 1
-- point 2
-- point 3
-- point 4
+- **Query data** from relational databases using SELECT statements
+- **Filter and sort** data using WHERE clauses and ORDER BY
+- **Aggregate data** from multiple tables using JOIN operations
+- **Edit and delete** data using INSERT, UPDATE, and DELETE statements
+- **Perform mathematical operations** and transform data formats
+- **Understand predicates** and expression evaluation order in SQL queries
 
-## :bulb: Built Using
+## :bulb: Supported Databases
 
-- [**a**]()
-- [**b**]()
-- [**c**]()
+- [**SQL Server**](https://www.microsoft.com/en-us/sql-server)
+- [**MySQL**](https://www.mysql.com/)
+- [**MariaDB**](https://mariadb.org/)
+- [**PostgreSQL**](https://www.postgresql.org/)
 
-## :iphone: Screenshots
+## :iphone: Key Concepts
 
-|                                   |                                   |
-| --------------------------------- | --------------------------------- |
-| <img src="images/"  width="300"/> | <img src="images/"  width="300"/> |
-| <img src="images/" width="300"/>  | <img src="images/" width="300"/>  |
-| <img src="images/" width="300"/>  | <img src="images/" width="300"/>  |
-| <img src="images/" width="300"/>  | <img src="images/" width="300"/>  |
-| <img src="images/" width="300"/>  | <img src="images/" width="300"/>  |
+| Concept | Description |
+| ------- | ----------- |
+| **SELECT** | Retrieve specific columns from a table |
+| **WHERE** | Filter rows based on conditions |
+| **ORDER BY** | Sort query results |
+| **JOIN** | Combine data from multiple tables |
+| **INSERT** | Add new records to a table |
+| **UPDATE** | Modify existing records |
+| **DELETE** | Remove records from a table |
 
 ## Instructions to run
 
 - Pre-requisites:
 
-  - < insert pre-requisite >
-  - < insert pre-requisite >
+  - A relational database management system (SQL Server, MySQL, MariaDB, or PostgreSQL)
+  - Basic understanding of database concepts
+  - Database client or IDE (e.g., SQL Server Management Studio, MySQL Workbench, DBeaver)
 
-- < directions to install >
+- Setup:
 
-```bash
-< insert code >
-```
+  1. Install your preferred database system
+  2. Create a database and sample tables for practice
+  3. Connect to your database using your chosen client
 
-- < directions to execute >
+- Practice SQL queries:
 
-```bash
-< insert code >
+```sql
+-- Example query to retrieve data
+SELECT EyeColor, Age 
+FROM Student 
+WHERE FirstName = 'Tim' 
+ORDER BY LastName ASC;
 ```
 
 <!-- LICENSE -->  
